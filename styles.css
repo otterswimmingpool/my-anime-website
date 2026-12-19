@@ -1,0 +1,136 @@
+body {
+    background-color: #000814;
+    margin: 0;
+    padding: 0;
+    font-family: Garamond, monospace;
+    color: #ffc300;
+    text-align: center;
+}
+
+.h1 {
+    text-align: center;
+    margin-top: 20px;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+.gallery {
+    overflow: hidden;
+    width: 100%;
+}
+
+.gallery-track {
+    display: flex;
+    width: max-content;
+    gap: 20px;
+    animation: scroll 25s linear infinite;
+}
+
+.item {
+    text-align: center;
+    min-width: 200px;
+}
+
+.item img {
+    width: 150px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid #001d3d;
+}
+
+.item p {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.about {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+
+    background-color: #001d3d;
+    padding: 25px;
+    border-radius: 15px;
+
+    max-width: 800px;
+    margin: 30px auto;
+}
+
+.about-text {
+    flex: 1;
+}
+
+.about img {
+    width: 250px;
+    height: 250px;
+    object-fit: contain;
+    background: transparent;
+}
+
+.gallery:hover .gallery-track {
+    animation-play-state: paused;
+}
+
+@keyframes scroll {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+.navbar {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    background-color: #001d3d;
+    padding: 20px;
+}
+
+.navbar a {
+    color: #ffc300;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.navbar a:hover {
+    color: #ffd60a;
+}
+
+.anime {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    padding: 20px;
+    background-color: #001d3d;
+    border-radius: 12px;
+}
+
+.anime-list {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    max-width: 800px;
+    margin: 30px auto;
+}
+
+.anime img {
+    width: 150px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: 2px solid #001d3d;
+}
+
+.anime h2 {
+    margin-bottom: 10px;
+}
+
+.rating {
+    color: gold;
+    font-size: 22px;
+    letter-spacing: 3px;
+}
