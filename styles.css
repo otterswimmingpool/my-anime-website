@@ -107,6 +107,11 @@ body {
     padding: 20px;
     background-color: #001d3d;
     border-radius: 12px;
+    transition: transform 0.25s ease; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
+}
+.anime:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.35);
 }
 
 .anime-list {
@@ -133,4 +138,58 @@ body {
     color: gold;
     font-size: 22px;
     letter-spacing: 3px;
+}
+
+.status {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-weight: bold;
+    font-size: 12px;
+    margin: 5px 0;
+}
+
+.completed {
+    background-color: #00ff00;
+    color: #000;
+}
+
+.watching {
+    background-color: #ffcc00;
+    color: #000;
+}
+
+.plan {
+    background-color: #ff6600;
+    color: #000;
+}
+
+.rating {
+    color: gold;
+    font-size: 22px;
+    letter-spacing: 3px;
+}
+
+.filters {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin: 25px 0;
+    flex-wrap: wrap;
+}
+
+.filters button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    background-color: #001d3d;
+    color: #ffc300;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.filters button:hover {
+    background-color: #003366;
+    transform: scale(1.05);
 }

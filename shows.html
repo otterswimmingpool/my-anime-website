@@ -15,10 +15,21 @@
 
 <h1>My Anime Collection</h1>
 
+<div class="filters">
+    <button onclick="filterAnime('all')">All</button>
+    <button onclick="filterAnime('completed')">Completed</button>
+    <button onclick="filterAnime('watching')">Watching</button>
+    <button onclick="filterAnime('plann')">Plan to Watch</button>
+
+</div>
+
 <div class="anime-list">
+
+
     <div class="anime">
         <img src="gallery-images/twst.webp" alt="Twisted Wonderland Image">
         <h2>Twisted Wonderland</h2>
+        <span class="status completed">Completed</span>
         <p class="rating">★★★★☆</p>
         <p>
             My friend recommended the game to me first, but I found the anime more entertaining.
@@ -29,6 +40,7 @@
     <div class="anime">
         <img src="gallery-images/apothecarydiaries.webp" alt="Apothecary Diaries Image">
         <h2>Apothecary Diaries</h2>
+        <span class="status watching">Watching</span>
         <p class="rating">★★★★☆</p>
         <p>
             This is a REALLY good show!
@@ -39,6 +51,7 @@
     <div class="anime">
         <img src="gallery-images/hunterxhunter.png" alt="Hunter X Hunter Image">
         <h2>Hunter X Hunter</h2>
+        <span class="status completed">Completed</span>
         <p class="rating">★★★★★</p>
         <p>
             Okay, it might seem long and indimidating, but it is PEAK... 
@@ -49,6 +62,7 @@
     <div class="anime">
         <img src="gallery-images/deathnote.jpg" alt="Death Note Image">
         <h2>Death Note</h2>
+        <span class="status completed">Completed</span>
         <p class="rating">★★★★★</p>
         <p>
             Unpopular opinion: Light > L
@@ -58,6 +72,7 @@
     <div class="anime">
         <img src="gallery-images/hetalia.jpg" alt="Hetalia Image">
         <h2>Hetalia</h2>
+        <span class="status completed">Completed</span>
         <p class="rating">★★★★★</p>
         <p>
             THIS IS MY FAVORITE ANIME OF ALL TIME. As someone who likes geography and history, I absolutely love it. 
@@ -68,6 +83,7 @@
     <div class="anime">
         <img src="gallery-images/spyxfamily.jpg" alt="Spy X Family Image">
         <h2>Spy X Family</h2>
+        <span class="status watching">Watching</span>
         <p class="rating">★★★☆☆</p>
         <p>
             Super cute anime! Anya is so adorable and funny, making it so funny and enjoyable to watch. Yor Forger is so tuff.
@@ -77,6 +93,7 @@
     <div class="anime">
         <img src="gallery-images/haikyuu.avif" alt="Haikyuu!! Image">
         <h2>Haikyuu!!</h2>
+        <span class="status watching">Watching</span>
         <p class="rating">★★★☆☆</p>
         <p>
             A great sports anime! The characters are well-developed and the matches are intense and exciting.
@@ -86,6 +103,7 @@
     <div class="anime">
         <img src="gallery-images/mha.avif" alt="My Hero Academia Image">
         <h2>My Hero Academia</h2>
+        <span class="status watching">Watching</span>
         <p class="rating">★★★☆☆</p>
         <p>
             So far, it is really funny and all the characters are well-developed and interesting.
@@ -96,6 +114,7 @@
         <img src="gallery-images/tshd.webp" alt="The Summer Hikaru Died Image">
         
         <h2>The Summer Hikaru Died</h2>
+        <span class="status watching">Watching</span>
         <p class="rating">★★★★☆</p>
         <p>
             Such an interesting and emotional anime!
@@ -106,6 +125,7 @@
         <img src="gallery-images/cellsatwork.webp" alt="Cells at Work! Image">
         
         <h2>Cells at Work!</h2>
+        <span class="status completed">Completed</span>
         <p class="rating">★★★★☆</p>
         <p>
             Really carried me through my health class this year!
@@ -116,13 +136,39 @@
         <img src="gallery-images/ohshc.webp" alt="Ouran Highschool Host Club Image">
         
         <h2>Ouran Highschool Host Club</h2>
+        <span class="status watching">Watching</span>
         <p class="rating">★★★★☆</p>
         <p>
             Really carried me through my health class this year!
         </p>
     </div>
 
+    <div class="anime">
+        <img src="gallery-images/solo.webp" alt="Solo Leveling Image">
+        
+        <h2>Solo Leveling</h2>
+        <span class="status completed">Completed</span>
+        <p class="rating">★★★☆☆</p>
+        <p>
+            WOW, its all just him aura-farming but its still good!
+        </p>
+    </div>
+
 </div>
+
+<script>
+    function filterAnime(status) {
+        let animeList = document.querySelectorAll('.anime');
+        animeList.forEach(anime => {
+            let animeStatus = anime.querySelector('.status').textContent.toLowerCase();
+            if (status === 'all' || animeStatus === status) {
+                anime.style.display = 'block';
+            } else {
+                anime.style.display = 'none';
+            }
+        });
+    }
+</script>
 
 </body>
 
