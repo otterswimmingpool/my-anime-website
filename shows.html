@@ -168,6 +168,41 @@
             }
         });
     }
+
+    document.addEventListener("mousemove", function(event) {
+        
+        let sparkle = document.createElement("span");
+
+        sparkle.classList.add("sparkle");
+
+        sparkle.style.left = event.clientX + "px";
+        sparkle.style.top = event.clientY + "px";
+
+        document.body.appendChild(sparkle);
+
+        setTimeout(function() {
+            sparkle.remove();
+        }, 600);
+    });
+
+    for (let i = 0; i < 25; i++) {
+
+        let petal = document.createElement("div");
+
+        petal.classList.add("sakura");
+
+        petal.style.left = Math.random() * 100 + "vw";
+
+        petal.style.setProperty("--size", Math.random() * 12 + 8 + "px");
+
+        petal.style.setProperty("--duration", Math.random() * 5 + 6 + "s");
+
+        petal.style.setProperty("--delay", Math.random() * -10 + "s");
+
+        petal.style.setProperty("--drift", Math.random() * 200 - 100 + "px");
+
+        document.body.appendChild(petal);
+    }
 </script>
 
 </body>
